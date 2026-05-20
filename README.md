@@ -2,6 +2,8 @@
 
 Static landing page for the $300 Workflow Leak Audit offer.
 
+Live page: https://newmind.github.io/workflow-leak-audit/
+
 ## Local Preview
 
 Open `index.html` in a browser, or run:
@@ -17,4 +19,3 @@ This can be published with GitHub Pages from a repository named `workflow-leak-a
 ## Payment
 
 The page intentionally does not store PayPal credentials. It tells buyers that payment is handled by PayPal invoice or marketplace contract after the scope is accepted.
-
