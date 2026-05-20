@@ -1,0 +1,44 @@
+name: Audit request
+description: Request a fixed-scope Workflow Leak Audit.
+title: "Audit request: "
+labels:
+  - audit-request
+body:
+  - type: input
+    id: workflow
+    attributes:
+      label: Workflow
+      description: What workflow should be reviewed?
+      placeholder: WhatsApp lead intake and Airtable handoff
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: Tools
+      description: Which tools are involved?
+      placeholder: n8n, Airtable, OpenAI, Slack
+    validations:
+      required: true
+  - type: textarea
+    id: pain
+    attributes:
+      label: Current pain
+      description: What is slow, expensive, unreliable, or manual?
+    validations:
+      required: true
+  - type: dropdown
+    id: payment
+    attributes:
+      label: Preferred payment
+      options:
+        - PayPal invoice
+        - Marketplace contract
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional context, timeline, or links.

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Workflow Leak Audit</title>
+    <meta
+      name="description"
+      content="A fixed-scope audit for AI, automation, and operations workflows that finds brittle handoffs, hidden manual work, and wasted API spend."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Workflow Leak Audit home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Workflow Leak Audit</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#scope">Scope</a>
+        <a href="#sample">Sample</a>
+        <a href="#request">Request</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Fixed-scope AI and automation audit</p>
+          <h1>Find the workflow leaks before another automation gets patched on top.</h1>
+          <p class="lede">
+            A concise audit for teams using n8n, Make, Zapier, Airtable, Slack, Gmail,
+            OpenAI, or internal scripts. You get ranked failure points, one first fix,
+            and an implementation scope you can approve or reject.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#request">Request a $300 audit</a>
+            <a class="button secondary" href="#sample">View sample memo</a>
+          </div>
+        </div>
+        <figure class="hero-visual" aria-label="Workflow leak map">
+          <img src="./assets/workflow-map.svg" alt="Workflow map showing source, automation, state, approval, and report checkpoints." />
+          <figcaption>Audit output: source of truth, state changes, failure points, and first fix.</figcaption>
+        </figure>
+      </section>
+
+      <section id="scope" class="band">
+        <div class="section-heading">
+          <p class="eyebrow">What gets inspected</p>
+          <h2>One messy workflow, traced end to end.</h2>
+        </div>
+        <div class="scope-grid">
+          <article>
+            <span class="step">01</span>
+            <h3>Map</h3>
+            <p>Triggers, payloads, state stores, approvals, retries, and the places people still copy data by hand.</p>
+          </article>
+          <article>
+            <span class="step">02</span>
+            <h3>Rank</h3>
+            <p>Three to five leaks ranked by business impact, reliability risk, and implementation size.</p>
+          </article>
+          <article>
+            <span class="step">03</span>
+            <h3>Scope</h3>
+            <p>One first fix with clear acceptance criteria, estimated timeline, and a handoff path.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sample" class="sample">
+        <div class="section-heading">
+          <p class="eyebrow">Sample memo</p>
+          <h2>State bugs usually hide between tools, not inside the prompt.</h2>
+        </div>
+        <div class="memo-layout">
+          <article class="memo">
+            <div class="memo-header">
+              <span>WhatsApp concierge workflow</span>
+              <span>Audit sample</span>
+            </div>
+            <h3>Recommended first fix</h3>
+            <p>
+              Add a state-transition guard before every outbound message: one canonical
+              conversation key, one allowed transition table, a final handoff check,
+              and temporary logging around failing paths.
+            </p>
+            <dl>
+              <div>
+                <dt>Leak</dt>
+                <dd>Phone number, WhatsApp contact ID, and Airtable record ID are used interchangeably.</dd>
+              </div>
+              <div>
+                <dt>Impact</dt>
+                <dd>Conversation state can split across rows, causing duplicate replies or missed handoff.</dd>
+              </div>
+              <div>
+                <dt>Fix size</dt>
+                <dd>One bounded debugging session, then one implementation pass if approved.</dd>
+              </div>
+            </dl>
+          </article>
+          <aside class="price-panel" aria-label="Pricing">
+            <h3>Pricing</h3>
+            <div class="price">$300</div>
+            <p>Audit memo for one workflow.</p>
+            <div class="price small">$900</div>
+            <p>Audit plus one small implementation. The audit can be credited toward the build.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="estimator" aria-labelledby="estimator-title">
+        <div class="section-heading">
+          <p class="eyebrow">Quick scope builder</p>
+          <h2 id="estimator-title">Generate the first audit brief.</h2>
+        </div>
+        <form id="scope-form">
+          <label>
+            Workflow
+            <input id="workflow" name="workflow" value="WhatsApp lead intake and Airtable handoff" />
+          </label>
+          <label>
+            Tools
+            <input id="tools" name="tools" value="n8n, WhatsApp Cloud API, Airtable, OpenAI, Slack" />
+          </label>
+          <label>
+            Current pain
+            <textarea id="pain" name="pain">The automation works sometimes, but state bugs and handoff failures make the team distrust it.</textarea>
+          </label>
+          <button class="button primary" type="submit">Build scope</button>
+        </form>
+        <output id="scope-output" aria-live="polite"></output>
+      </section>
+
+      <section id="request" class="request">
+        <div class="section-heading">
+          <p class="eyebrow">Request</p>
+          <h2>Start with one paid audit, not an open-ended rebuild.</h2>
+        </div>
+        <div class="request-grid">
+          <div>
+            <p>
+              Payment is handled by PayPal invoice or marketplace contract after the scope is accepted.
+              No production credentials are needed for the first review.
+            </p>
+            <a class="button primary" href="https://github.com/newmind/workflow-leak-audit/issues/new?title=Audit%20request&body=Workflow%3A%0ATools%3A%0ACurrent%20pain%3A%0ATimeline%3A%0APreferred%20payment%3A%20PayPal%20invoice%20or%20marketplace%20contract%0A">Open an audit request</a>
+          </div>
+          <ul class="checks" aria-label="Audit boundaries">
+            <li>No fake reviews, spam, scraping abuse, or credential sharing.</li>
+            <li>No medical, legal, trading, or security claims without permitted scope.</li>
+            <li>Refund the audit if no credible first fix is identified.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Workflow Leak Audit</span>
+      <span>Built for small teams that need one reliable fix.</span>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
